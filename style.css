@@ -32,6 +32,21 @@ header.site-header {
   overflow: hidden;
 }
 
+header.site-header--photo {
+  background-size: cover;
+  background-position: center 65%;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem 3.6rem;
+}
+
+header.site-header--photo h1,
+header.site-header--photo p {
+  text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+}
+
 header.site-header .header-inner {
   position: relative;
   z-index: 2;
