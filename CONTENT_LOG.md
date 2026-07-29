@@ -10,9 +10,43 @@
 | 2026-07-29 | articles/atami-day-trip-onsen.html | 熱海エリアの日帰り温泉4選 |
 | 2026-07-29 | articles/kusatsu-day-trip-onsen.html | 草津温泉（群馬）の日帰り入浴3選 |
 | 2026-07-29 | articles/kanto-sauna-onsen-matome.html | 関東近郊のサウナ×日帰り温泉まとめ（既存記事からのまとめ記事） |
+| 2026-07-29 | articles/takenoyu-jigokudani-yuka.html | 岳の湯・地獄谷温泉 裕花（熊本・小国）実体験レポート |
+
+## 本人が実際に撮影した写真アーカイブ（重要）
+
+masakiさんが実際に温泉を訪れた際の写真が images/ フォルダにあります（GPS等のメタデータは削除済み）。これらは「実体験ベース」の高品質な記事を書ける貴重な素材なので、Web検索だけで書く記事より優先度を上げて活用を検討してください。
+
+判明している施設と使用済み・未使用の状況：
+
+| ファイル名 | 施設名 | 状況 |
+|---|---|---|
+| gin-no-yu-01.jpg, gin-no-yu-02.jpg | 銀の湯 | 未使用（記事化候補） |
+| shiraiwa-onsen-kazokuburo.jpg | 白岩温泉 家族風呂 | 未使用（記事化候補） |
+| kannawa-mushiyu.jpg | 鉄輪蒸し湯（大分・別府） | 未使用（記事化候補） |
+| takenoyu-jigokudani-yuka-01〜16.jpg, takenoyu-jigokumushi-ingredients.jpg, takenoyu-jigokudani-steam-view.jpg, takenoyu-waiting-room-stove.jpg | 岳の湯・地獄谷温泉 裕花（熊本県小国町、公式サイト https://yu-ka.info/） | 使用済み（articles/takenoyu-jigokudani-yuka.html で使用） |
+| jersey-farm-couple-softcream.jpg | ジャージー牧場 カップル（熊本県小国町、ソフトクリームの店。TEL 0967-46-5838） | 使用済み（articles/takenoyu-jigokudani-yuka.html の周辺グルメで使用） |
+| bear-cafe-curry.jpg | BEAR（熊本県小国町、隠れ家カフェ。TEL 0967-46-6177） | 使用済み（articles/takenoyu-jigokudani-yuka.html の周辺グルメで使用） |
+| nabegataki-waterfall-01〜04.jpg | 鍋ヶ滝（裏見の滝、熊本県小国町黒渕） | 使用済み（articles/takenoyu-jigokudani-yuka.html の周辺観光で使用。01と04のみ使用、02・03は未使用） |
+| kanazawa-takitei-01, 02.jpg | 金沢 滝亭 | 未使用（記事化候補） |
+| kagoshima-sheraton-lounge.jpg | 鹿児島シェラトンホテル（サウナ後の休憩ラウンジ） | 未使用（記事化候補、サウナ関連） |
+| hagenoyu-horainoyu-01〜03.jpg | はげの湯温泉 豊礼の湯（大分・九重エリア、山の絶景露天風呂） | 未使用（記事化候補） |
+| wadaya-bessou.jpg | 和田屋別荘 | 未使用（記事化候補） |
+| obama-juraku-01, 02.jpg | 小浜温泉 寿楽（長崎） | 未使用（記事化候補） |
+| unlabeled-*.jpg（4枚） | 撮影場所不明（本人に確認が必要） | 未使用。場所が分かるまで記事には使わない |
+
+注意：BEARのカフェで撮影された子供の写真（本人のお子さんと思われる）は、プライバシー配慮のためimagesフォルダに保存せず、サイトにも一切使用していない。今後も家族・子供が写り込んだ写真は本人の明示的な許可なく公開しないこと。
+
+新しい施設記事を書く際は、まずこの表に対応する実写真があるか確認し、あれば公式サイト等でファクトチェックしたうえで記事に組み込んでください（写真の説明文で施設名を断定する場合は、この表の対応関係を根拠にする。表にない写真は場所を断定しない）。
 
 ## 次に書くネタの候補キュー（上から順に消化。書いたら「公開済み記事」に移動し、ここから削除する）
 
+- 銀の湯の記事（実写真あり、施設名から検索して詳細を確認）
+- 白岩温泉 家族風呂の記事（実写真あり）
+- 鉄輪蒸し湯（大分・別府）の記事（実写真あり）
+- はげの湯温泉 豊礼の湯（大分・九重）の記事（実写真あり）
+- 金沢 滝亭の記事（実写真あり）
+- 小浜温泉 寿楽（長崎）の記事（実写真あり）
+- 和田屋別荘の記事（実写真あり）
 - 有馬温泉（関西）の日帰り温泉特集
 - 城崎温泉（関西・外湯めぐり）の日帰り特集
 - 由布院・別府（九州）の日帰り温泉特集
