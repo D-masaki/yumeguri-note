@@ -223,6 +223,48 @@ table.spot-table th, table.spot-table td {
 table.spot-table th { background: var(--accent-light); color: var(--accent-dark); }
 table.spot-table tr:nth-child(even) td { background: #faf9f5; }
 
+figure.article-photo {
+  margin: 1.2rem 0;
+}
+
+figure.article-photo img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+figure.article-photo figcaption {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+  margin: 1.2rem 0;
+}
+
+.photo-grid figure.article-photo { margin: 0; }
+
+@media (max-width: 520px) {
+  .photo-grid { grid-template-columns: 1fr; }
+}
+
+.experience-note {
+  background: #f2f7fb;
+  border-left: 4px solid #4d84b5;
+  padding: 0.9rem 1.1rem;
+  border-radius: 6px;
+  margin: 1.2rem 0;
+  font-size: 0.92rem;
+}
+
+.experience-note strong { color: #2c5479; }
+
 footer {
   text-align: center;
   padding: 2rem 1.5rem;

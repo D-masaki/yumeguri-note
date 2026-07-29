@@ -88,5 +88,7 @@ masakiさんが実際に温泉を訪れた際の写真が images/ フォルダ�
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Fcharset%3Dutf-8%26f_max%3D30%26l-id%3DtopC_search_keyword%26f_query%3D%25E8%258D%2589%25E6%25B4%25A5%25E6%25B8%25A9%25E6%25B3%2589&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
 - 楽天市場の「サウナグッズ」検索結果ページへのアフィリエイトリンクを発行済み。articles/kanto-sauna-onsen-matome.html のaffiliate-box内で使用中。
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/5629545d.d8b6e57f.5629545e.49feb8fc/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B5%25E3%2582%25A6%25E3%2583%258A%25E3%2582%25B0%25E3%2583%2583%25E3%2583%2584%2F%3Fl-id%3Dpc_header_search_suggest&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
+- 楽天トラベルの「小国」検索結果ページへのアフィリエイトリンクを発行済み。articles/takenoyu-jigokudani-yuka.html のaffiliate-box内で使用中。
+  - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Ff_query%3D%258F%25AC%258D%2591%26f_cd_application%3D%26f_invoice_qualified%3D0%26f_max%3D30%26f_flg%3D%26f_category%3D0%26f_teikei%3D%26f_area%3D%26f_chu%3D%26f_shou%3D%26f_cd_chain%3D%26f_all_chain%3D0%26f_sort%3D0&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
 - A8.net：まだ登録待ち
 - 汎用（地域を問わない）楽天トラベルリンクはまだ未発行。onsen-kiso.htmlのaffiliate-boxは引き続きプレースホルダーのまま。
