@@ -11,6 +11,7 @@
 | 2026-07-29 | articles/kusatsu-day-trip-onsen.html | 草津温泉（群馬）の日帰り入浴3選 |
 | 2026-07-29 | articles/kanto-sauna-onsen-matome.html | 関東近郊のサウナ×日帰り温泉まとめ（既存記事からのまとめ記事） |
 | 2026-07-29 | articles/takenoyu-jigokudani-yuka.html | 岳の湯・地獄谷温泉 裕花（熊本・小国）実体験レポート |
+| 2026-07-30 | articles/laqua-sauna-rentola.html | Sauna Lounge Rentola（ラクーア・東京ドームシティ）実体験レポート |
 
 ## 本人が実際に撮影した写真アーカイブ（重要）
 
@@ -33,13 +34,19 @@ masakiさんが実際に温泉を訪れた際の写真が images/ フォルダ�
 | wadaya-bessou.jpg | 和田屋別荘 | 未使用（記事化候補） |
 | obama-juraku-01, 02.jpg | 小浜温泉 寿楽（長崎） | 未使用（記事化候補） |
 | unlabeled-*.jpg（4枚） | 撮影場所不明（本人に確認が必要） | 未使用。場所が分かるまで記事には使わない |
+| laqua-rentola-room.jpg, laqua-rentola-room-alt.jpg, laqua-rentola-sauna-interior.jpg, laqua-rentola-sauna-interior2.jpg, laqua-rentola-sauna-ceiling.jpg, laqua-rentola-stove.jpg, laqua-rentola-tub.jpg | Sauna Lounge Rentola（ラクーア・東京ドームシティ、公式サイト https://www.laqua.jp/sauna_rentola/） | 使用済み（articles/laqua-sauna-rentola.html で使用） |
 
 注意：BEARのカフェで撮影された子供の写真（本人のお子さんと思われる）は、プライバシー配慮のためimagesフォルダに保存せず、サイトにも一切使用していない。今後も家族・子供が写り込んだ写真は本人の明示的な許可なく公開しないこと。
 
 新しい施設記事を書く際は、まずこの表に対応する実写真があるか確認し、あれば公式サイト等でファクトチェックしたうえで記事に組み込んでください（写真の説明文で施設名を断定する場合は、この表の対応関係を根拠にする。表にない写真は場所を断定しない）。
 
+## サウナ記事の構成方針（本人からの指示）
+
+東京都内の個室・専門サウナ施設は「駅別・エリア別」にまとめる構成にする（例：「後楽園・水道橋駅周辺のサウナ施設まとめ」のような形）。Sauna Lounge Rentola（ラクーア／後楽園）はこの東京駅別シリーズの最初の1軒という位置づけ。今後、都内の個室サウナ・サウナ専門施設の実体験記事が増えてきたら、エリア別・駅別のまとめ記事（kanto-sauna-onsen-matomeのような形式）を作成する。
+
 ## 次に書くネタの候補キュー（上から順に消化。書いたら「公開済み記事」に移動し、ここから削除する）
 
+- 東京都内・駅別サウナ施設まとめの企画（後楽園エリアはSauna Lounge Rentolaが第一弾。他エリアの個室サウナ実体験が増え次第、エリア別まとめ記事を作成）
 - 銀の湯の記事（実写真あり、施設名から検索して詳細を確認）
 - 白岩温泉 家族風呂の記事（実写真あり）
 - 鉄輪蒸し湯（大分・別府）の記事（実写真あり）
@@ -90,5 +97,7 @@ masakiさんが実際に温泉を訪れた際の写真が images/ フォルダ�
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/5629545d.d8b6e57f.5629545e.49feb8fc/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B5%25E3%2582%25A6%25E3%2583%258A%25E3%2582%25B0%25E3%2583%2583%25E3%2583%2584%2F%3Fl-id%3Dpc_header_search_suggest&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
 - 楽天トラベルの「小国」検索結果ページへのアフィリエイトリンクを発行済み。articles/takenoyu-jigokudani-yuka.html のaffiliate-box内で使用中。
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Ff_query%3D%258F%25AC%258D%2591%26f_cd_application%3D%26f_invoice_qualified%3D0%26f_max%3D30%26f_flg%3D%26f_category%3D0%26f_teikei%3D%26f_area%3D%26f_chu%3D%26f_shou%3D%26f_cd_chain%3D%26f_all_chain%3D0%26f_sort%3D0&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
+- 楽天トラベルの「ラクーア」検索結果ページへのアフィリエイトリンクを発行済み。articles/laqua-sauna-rentola.html のaffiliate-box内で使用中。
+  - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Fcharset%3Dutf-8%26f_max%3D30%26l-id%3DtopC_search_keyword%26f_query%3D%25E3%2583%25A9%25E3%2582%25AF%25E3%2583%25BC%25E3%2582%25A2&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
 - A8.net：まだ登録待ち
 - 汎用（地域を問わない）楽天トラベルリンクはまだ未発行。onsen-kiso.htmlのaffiliate-boxは引き続きプレースホルダーのまま。
