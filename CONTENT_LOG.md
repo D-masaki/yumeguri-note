@@ -104,5 +104,7 @@ masakiさんが実際に温泉を訪れた際の写真が images/ フォルダ�
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Ff_query%3D%258F%25AC%258D%2591%26f_cd_application%3D%26f_invoice_qualified%3D0%26f_max%3D30%26f_flg%3D%26f_category%3D0%26f_teikei%3D%26f_area%3D%26f_chu%3D%26f_shou%3D%26f_cd_chain%3D%26f_all_chain%3D0%26f_sort%3D0&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
 - 楽天トラベルの「ラクーア」検索結果ページへのアフィリエイトリンクを発行済み。articles/laqua-sauna-rentola.html のaffiliate-box内で使用中。
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Fcharset%3Dutf-8%26f_max%3D30%26l-id%3DtopC_search_keyword%26f_query%3D%25E3%2583%25A9%25E3%2582%25AF%25E3%2583%25BC%25E3%2582%25A2&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
+- 楽天トラベルの「有馬温泉」検索結果ページへのアフィリエイトリンクを発行済み。articles/arima-onsen-gin-no-yu.html のaffiliate-box内で使用中。
+  - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Fcharset%3Dutf-8%26f_max%3D30%26l-id%3DtopC_search_keyword%26f_query%3D%25E6%259C%2589%25E9%25A6%25AC%25E6%25B8%25A9%25E6%25B3%2589&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
 - A8.net：まだ登録待ち
 - 汎用（地域を問わない）楽天トラベルリンクはまだ未発行。onsen-kiso.htmlのaffiliate-boxは引き続きプレースホルダーのまま。
