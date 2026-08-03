@@ -12,6 +12,7 @@
 | 2026-07-29 | articles/kanto-sauna-onsen-matome.html | 関東近郊のサウナ×日帰り温泉まとめ（既存記事からのまとめ記事） |
 | 2026-07-29 | articles/takenoyu-jigokudani-yuka.html | 岳の湯・地獄谷温泉 裕花（熊本・小国）実体験レポート |
 | 2026-07-30 | articles/laqua-sauna-rentola.html | Sauna Lounge Rentola（ラクーア・東京ドームシティ）実体験レポート |
+| 2026-08-03 | articles/arima-onsen-gin-no-yu.html | 有馬温泉 銀の湯（兵庫・神戸）実体験レポート |
 
 ## 本人が実際に撮影した写真アーカイブ（重要）
 
@@ -21,7 +22,7 @@ masakiさんが実際に温泉を訪れた際の写真が images/ フォルダ�
 
 | ファイル名 | 施設名 | 状況 |
 |---|---|---|
-| gin-no-yu-01.jpg, gin-no-yu-02.jpg | 銀の湯 | 未使用（記事化候補） |
+| gin-no-yu-01.jpg, gin-no-yu-02.jpg | 銀の湯（有馬温泉、兵庫県神戸市北区有馬町1039-1。公式サイト https://arimaspa-kingin.jp/） | 使用済み（articles/arima-onsen-gin-no-yu.html で使用） |
 | shiraiwa-onsen-kazokuburo.jpg | 白岩温泉 家族風呂 | 未使用（記事化候補） |
 | kannawa-mushiyu.jpg | 鉄輪蒸し湯（大分・別府） | 未使用（記事化候補） |
 | takenoyu-jigokudani-yuka-01〜16.jpg, takenoyu-jigokumushi-ingredients.jpg, takenoyu-jigokudani-steam-view.jpg, takenoyu-waiting-room-stove.jpg | 岳の湯・地獄谷温泉 裕花（熊本県小国町、公式サイト https://yu-ka.info/） | 使用済み（articles/takenoyu-jigokudani-yuka.html で使用） |
@@ -52,7 +53,6 @@ masakiさんが実際に温泉を訪れた際の写真が images/ フォルダ�
 ## 次に書くネタの候補キュー（上から順に消化。書いたら「公開済み記事」に移動し、ここから削除する）
 
 - 東京都内・駅別サウナ施設まとめの企画（後楽園エリアはSauna Lounge Rentolaが第一弾。他エリアの個室サウナ実体験が増え次第、エリア別まとめ記事を作成）
-- 銀の湯の記事（実写真あり、施設名から検索して詳細を確認）
 - 白岩温泉 家族風呂の記事（実写真あり）
 - 鉄輪蒸し湯（大分・別府）の記事（実写真あり）
 - はげの湯温泉 豊礼の湯（大分・九重）の記事（実写真あり）
