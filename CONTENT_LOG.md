@@ -13,6 +13,7 @@
 | 2026-07-29 | articles/takenoyu-jigokudani-yuka.html | 岳の湯・地獄谷温泉 裕花（熊本・小国）実体験レポート |
 | 2026-07-30 | articles/laqua-sauna-rentola.html | Sauna Lounge Rentola（ラクーア・東京ドームシティ）実体験レポート |
 | 2026-08-03 | articles/arima-onsen-gin-no-yu.html | 有馬温泉 銀の湯（兵庫・神戸）実体験レポート |
+| 2026-08-13 | articles/shiraiwa-onsen-kazokuburo.html | 白岩温泉家族風呂（熊本・小国／杖立温泉）実体験レポート |
 
 ## 本人が実際に撮影した写真アーカイブ（重要）
 
@@ -23,7 +24,7 @@ masakiさんが実際に温泉を訪れた際の写真が images/ フォルダ�
 | ファイル名 | 施設名 | 状況 |
 |---|---|---|
 | gin-no-yu-01.jpg, gin-no-yu-02.jpg | 銀の湯（有馬温泉、兵庫県神戸市北区有馬町1039-1。公式サイト https://arimaspa-kingin.jp/） | 使用済み（articles/arima-onsen-gin-no-yu.html で使用） |
-| shiraiwa-onsen-kazokuburo.jpg | 白岩温泉 家族風呂 | 未使用（記事化候補） |
+| shiraiwa-onsen-kazokuburo.jpg | 白岩温泉 家族風呂（熊本県阿蘇郡小国町下城4111、杖立温泉。公式サイト https://tsuetate-onsen.com/Facilities/250） | 使用済み（articles/shiraiwa-onsen-kazokuburo.html で使用） |
 | kannawa-mushiyu.jpg | 鉄輪蒸し湯（大分・別府） | 未使用（記事化候補） |
 | takenoyu-jigokudani-yuka-01〜16.jpg, takenoyu-jigokumushi-ingredients.jpg, takenoyu-jigokudani-steam-view.jpg, takenoyu-waiting-room-stove.jpg | 岳の湯・地獄谷温泉 裕花（熊本県小国町、公式サイト https://yu-ka.info/） | 使用済み（articles/takenoyu-jigokudani-yuka.html で使用） |
 | jersey-farm-couple-softcream.jpg | ジャージー牧場 カップル（熊本県小国町、ソフトクリームの店。TEL 0967-46-5838） | 使用済み（articles/takenoyu-jigokudani-yuka.html の周辺グルメで使用） |
@@ -53,7 +54,6 @@ masakiさんが実際に温泉を訪れた際の写真が images/ フォルダ�
 ## 次に書くネタの候補キュー（上から順に消化。書いたら「公開済み記事」に移動し、ここから削除する）
 
 - 東京都内・駅別サウナ施設まとめの企画（後楽園エリアはSauna Lounge Rentolaが第一弾。他エリアの個室サウナ実体験が増え次第、エリア別まとめ記事を作成）
-- 白岩温泉 家族風呂の記事（実写真あり）
 - 鉄輪蒸し湯（大分・別府）の記事（実写真あり）
 - はげの湯温泉 豊礼の湯（大分・九重）の記事（実写真あり）
 - 金沢 滝亭の記事（実写真あり）
@@ -100,7 +100,7 @@ masakiさんが実際に温泉を訪れた際の写真が images/ フォルダ�
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Fcharset%3Dutf-8%26f_max%3D30%26l-id%3DtopC_search_keyword%26f_query%3D%25E8%258D%2589%25E6%25B4%25A5%25E6%25B8%25A9%25E6%25B3%2589&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
 - 楽天市場の「サウナグッズ」検索結果ページへのアフィリエイトリンクを発行済み。articles/kanto-sauna-onsen-matome.html のaffiliate-box内で使用中。
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/5629545d.d8b6e57f.5629545e.49feb8fc/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B5%25E3%2582%25A6%25E3%2583%258A%25E3%2582%25B0%25E3%2583%2583%25E3%2583%2584%2F%3Fl-id%3Dpc_header_search_suggest&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
-- 楽天トラベルの「小国」検索結果ページへのアフィリエイトリンクを発行済み。articles/takenoyu-jigokudani-yuka.html のaffiliate-box内で使用中。
+- 楽天トラベルの「小国」検索結果ページへのアフィリエイトリンクを発行済み。articles/takenoyu-jigokudani-yuka.html、articles/shiraiwa-onsen-kazokuburo.html のaffiliate-box内で使用中。
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Ff_query%3D%258F%25AC%258D%2591%26f_cd_application%3D%26f_invoice_qualified%3D0%26f_max%3D30%26f_flg%3D%26f_category%3D0%26f_teikei%3D%26f_area%3D%26f_chu%3D%26f_shou%3D%26f_cd_chain%3D%26f_all_chain%3D0%26f_sort%3D0&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
 - 楽天トラベルの「ラクーア」検索結果ページへのアフィリエイトリンクを発行済み。articles/laqua-sauna-rentola.html のaffiliate-box内で使用中。
   - リンク（href）: https://hb.afl.rakuten.co.jp/hgc/56292f9f.37ac8f85.56292fa0.af6a1042/?pc=https%3A%2F%2Fkw.travel.rakuten.co.jp%2Fkeyword%2FSearch.do%3Fcharset%3Dutf-8%26f_max%3D30%26l-id%3DtopC_search_keyword%26f_query%3D%25E3%2583%25A9%25E3%2582%25AF%25E3%2583%25BC%25E3%2582%25A2&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9
